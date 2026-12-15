@@ -1,0 +1,34 @@
+# Quartus Prime generated files
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+.qsys_edit/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.pof
+*.sof
+*.sld
+*.qarlog
+*.qar
+
+# ModelSim / Questa
+work/
+transcript
+*.wlf
+*.vstf
+modelsim.ini
+
+# Archives and OS files
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
